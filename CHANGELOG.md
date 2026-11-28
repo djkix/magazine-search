@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.39.0](https://github.com/djkix/magazine-search/compare/v0.38.0...v0.39.0) (2026-11-28)
+
+
+### Features
+
+* **compose:** PDF retraités sur un NAS en NFS, facultatif ([aac1e22](https://github.com/djkix/magazine-search/commit/aac1e2217e880ca6aa3c798a97060748b9008e8a))
+* **partage:** bouton « Partager » visible aussi sur le web ([a9cdab3](https://github.com/djkix/magazine-search/commit/a9cdab3ad7fd1d04654dea428efa54a12a5b0356))
+
 ## [0.38.0](https://github.com/djkix/magazine-search/compare/v0.37.0...v0.38.0) (2026-10-23)
 
 
