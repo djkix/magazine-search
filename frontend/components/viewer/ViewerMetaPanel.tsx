@@ -192,7 +192,7 @@ export default function ViewerMetaPanel({
                     jamais révélé au survol — son apparition/disparition au
                     survol faisait recalculer la largeur du texte tronqué à
                     côté, perçu comme un saut de mise en page. */}
-                <ShareButton kind="article" id={article.id} className="lg:hidden" />
+                <ShareButton kind="article" id={article.id} />
                 {user.is_admin && (
                   <span className="hidden items-center gap-1 group-hover:flex">
                     <button onClick={() => startEdit(article)} className="text-foreground-muted hover:text-foreground">

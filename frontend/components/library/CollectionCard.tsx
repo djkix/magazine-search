@@ -44,7 +44,7 @@ export default function CollectionCard({
           {count !== 1 ? "s" : ""}
         </Link>
         {coverMagazineId && (
-          <ShareButton kind="magazine" id={coverMagazineId} className="shrink-0 lg:hidden" />
+          <ShareButton kind="magazine" id={coverMagazineId} className="shrink-0" />
         )}
       </div>
     </div>

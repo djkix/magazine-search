@@ -94,7 +94,7 @@
 - Les liens posés par Gemini ne sont pas effacés par un recalcul des mots-clés
 
 ### 🔗 Partage par lien
-- Bouton « Partager » **mobile uniquement**, sur chaque article et chaque couverture : ouvre le partage système (WhatsApp, Messages…)
+- Bouton « Partager » sur chaque article et chaque couverture, **sur mobile comme sur le web** : ouvre le partage système (WhatsApp, Messages…) ou, à défaut, copie le lien
 - Lien public **sans compte**, lecture en **streaming par plages HTTP** (jamais un téléchargement complet)
 - Aperçu enrichi (titre, collection, couverture) dans WhatsApp et consorts
 - ⚠️ **Pas d'expiration ni de révocation** ; un lien d'article donne accès au magazine entier. Pensé pour un canal privé

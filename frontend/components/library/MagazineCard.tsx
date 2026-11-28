@@ -80,7 +80,7 @@ export default function MagazineCard({
             <ShareButton
               kind="magazine"
               id={magazine.id}
-              className="shrink-0 lg:hidden"
+              className="shrink-0"
             />
           )}
         </div>
