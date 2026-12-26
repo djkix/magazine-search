@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.39.2](https://github.com/djkix/magazine-search/compare/v0.39.1...v0.39.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **ocr:** délai OCR porté à 45 min, job de traitement à 50 min ([4f74ce6](https://github.com/djkix/magazine-search/commit/4f74ce6370985cf747102795574bec8c77511c69))
+
 ## [0.39.1](https://github.com/djkix/magazine-search/compare/v0.39.0...v0.39.1) (2026-12-26)
 
 
