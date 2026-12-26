@@ -168,6 +168,13 @@ def _lancer_ocrmypdf(source_path: Path, output_path: Path, mode: str) -> subproc
                 "pdf",
                 "--optimize",
                 "0",
+                # Une page à la fois. Par défaut ocrmypdf lance un traitement
+                # par cœur visible (8 sur le serveur), alors que le worker est
+                # borné à 1,5 CPU et 2 Go : une page de journal rendue à
+                # 400 DPI pèse déjà ~1,2 Go, et le noyau tuait les traitements
+                # (code -9) dès qu'il y en avait deux de front.
+                "--jobs",
+                "1",
                 str(source_path),
                 str(output_path),
             ],
