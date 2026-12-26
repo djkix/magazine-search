@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.39.1](https://github.com/djkix/magazine-search/compare/v0.39.0...v0.39.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **ocr:** une page à la fois, le worker manquait de mémoire ([5d63807](https://github.com/djkix/magazine-search/commit/5d6380789065781b93d4985cfb1403f20f42ef78))
+
 ## [0.39.0](https://github.com/djkix/magazine-search/compare/v0.38.0...v0.39.0) (2026-11-28)
 
 
