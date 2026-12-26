@@ -187,7 +187,7 @@ def _lancer_ocrmypdf(source_path: Path, output_path: Path, mode: str) -> subproc
             text=True,
             check=False,
             # Sans timeout, un PDF pathologique bloque l'unique worker
-            # indéfiniment. La borne est tenue sous le job_timeout RQ de 30 min
+            # indéfiniment. La borne est tenue sous le job_timeout RQ de 50 min
             # pour que l'échec soit signalé proprement sur le numéro plutôt que
             # par la mort du job.
             timeout=settings.ocr_timeout_seconds,

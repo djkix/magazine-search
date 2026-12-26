@@ -227,12 +227,12 @@ def run_scan(db: Session) -> tuple[str, int]:
         magazine.scan_status = ScanStatus.queued
         db.commit()
         ingestion_queue.enqueue(
-            process_magazine, magazine_id, job_timeout="30m", on_failure=handle_process_magazine_failure
+            process_magazine, magazine_id, job_timeout="50m", on_failure=handle_process_magazine_failure
         )
 
     for magazine_id in retry_ids:
         ingestion_queue.enqueue(
-            process_magazine, magazine_id, job_timeout="30m", on_failure=handle_process_magazine_failure
+            process_magazine, magazine_id, job_timeout="50m", on_failure=handle_process_magazine_failure
         )
 
     for magazine_id in relocated_ids:

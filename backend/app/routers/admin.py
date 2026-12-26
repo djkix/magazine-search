@@ -174,7 +174,7 @@ def retry_failed(db: Session = Depends(get_db)):
     db.commit()
     for magazine in failed:
         ingestion_queue.enqueue(
-            process_magazine, magazine.id, job_timeout="30m", on_failure=handle_process_magazine_failure
+            process_magazine, magazine.id, job_timeout="50m", on_failure=handle_process_magazine_failure
         )
     return RetryFailedResponse(retried=len(failed))
 
@@ -238,7 +238,7 @@ def reocr_magazines_without_sommaire(db: Session = Depends(get_db)):
     db.commit()
     for magazine in magazines:
         ingestion_queue.enqueue(
-            process_magazine, magazine.id, job_timeout="30m", on_failure=handle_process_magazine_failure
+            process_magazine, magazine.id, job_timeout="50m", on_failure=handle_process_magazine_failure
         )
     logger.warning("OCR complet relancé pour %d numéro(s) sans sommaire", len(magazines))
     return {"reprocessed": len(magazines), "mode": "ocr"}
@@ -255,7 +255,7 @@ def reprocess_magazine(magazine_id: int, db: Session = Depends(get_db)):
     magazine.error_message = None
     db.commit()
     ingestion_queue.enqueue(
-        process_magazine, magazine_id, job_timeout="30m", on_failure=handle_process_magazine_failure
+        process_magazine, magazine_id, job_timeout="50m", on_failure=handle_process_magazine_failure
     )
     return {"status": "queued"}
 
